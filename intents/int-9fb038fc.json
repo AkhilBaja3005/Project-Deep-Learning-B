@@ -1,0 +1,13 @@
+{
+  "avoid_paths": [],
+  "created": "2026-12-15T14:59:56.391Z",
+  "expires": "2026-12-15T18:59:56.391Z",
+  "id": "int-9fb038fc",
+  "owner": "akhilkumarbaja",
+  "status": "active",
+  "task": "T-sim",
+  "touch_interfaces": [],
+  "touch_paths": [
+    "sim/**"
+  ]
+}
