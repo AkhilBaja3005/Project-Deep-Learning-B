@@ -1,0 +1,12 @@
+{
+  "branch": "agent-ledger",
+  "created": "2026-12-15T14:30:15.125Z",
+  "id": "L-7a8f7eae",
+  "remote": "https://github.com/AkhilBaja3005/Project-Deep-Learning-B.git",
+  "settings": {
+    "enforcement": "warn",
+    "invite_policy": "members",
+    "lead": "akhilkumarbaja"
+  },
+  "version": 1
+}
