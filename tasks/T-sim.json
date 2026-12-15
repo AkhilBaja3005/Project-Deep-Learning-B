@@ -1,9 +1,13 @@
 {
-  "claim": null,
+  "claim": {
+    "expires": "2026-12-15T18:59:53.189Z",
+    "owner": "akhilkumarbaja",
+    "ts": "2026-12-15T14:59:53.189Z"
+  },
   "created_by": "akhilkumarbaja",
   "deps": [],
   "handoff": null,
   "id": "T-sim",
-  "status": "open",
+  "status": "claimed",
   "title": "Simulation: Isaac Sim failure episodes on Brev (insert_HDMI_fail)"
 }
